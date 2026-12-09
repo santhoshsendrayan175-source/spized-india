@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea,
+  label,
+  summary,
+  [role='button'],
+  [tabindex='0'],
+  .cursor-pointer {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Barlow Condensed', 'Oswald', sans-serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.bg-main-catalog {
+  background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 260px, #f4f6f9 100%);
+}
+
+.bg-subpage-canvas {
+  background: linear-gradient(180deg, #eef2f7 0%, #f6f8fb 280px, #f3f5f8 100%);
+}
+
+.bg-studio-cyclorama {
+  background: linear-gradient(180deg, #f8fafc 0%, #edf1f6 65%, #e2e8f0 100%);
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #111111;
+}
+
+@keyframes spized-emblem-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 0.88;
+  }
+}
+
+.animate-spized-emblem {
+  animation: spized-emblem-pulse 1.3s ease-in-out infinite;
+}
